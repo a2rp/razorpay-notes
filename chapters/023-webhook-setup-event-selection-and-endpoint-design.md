@@ -10,7 +10,7 @@ Use separate endpoints or clearly separated configuration for Test Mode and Live
 
 Your endpoint should accept POST, preserve the raw bytes, validate the signature, store the event ID and payload safely, then enqueue processing. Return a success response only after the event is durably accepted. Business processing can happen asynchronously. Keep the handler fast and protect it from unbounded payloads or traffic.
 
-## Exercise and answers
+## Exercises and answers
 
 1. Why not subscribe to every available event?
    Answer: Unneeded events add noise, processing load, and more chances for mistakes.
@@ -27,3 +27,4 @@ Answer: Subscribe to the documented payment and refund events needed by the inte
 ## Key takeaway
 
 A webhook subscription is an operational integration: define the event contract, endpoint owner, security, and monitoring.
+
