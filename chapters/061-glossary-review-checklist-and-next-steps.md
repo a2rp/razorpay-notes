@@ -42,6 +42,11 @@ Challenge: Explain the payment flow to a new teammate in five sentences.
 
 Answer: The server calculates and saves the order. It creates a Razorpay Order and gives Checkout only the documented public data. The customer completes or abandons a method. The server validates the returned signature and the payment’s required status, while webhooks help synchronize later events. Fulfilment and accounting updates are deduplicated and reconciled.
 
+## Key takeaway
+
+Razorpay integrations are reliable when server-side verification, safe event processing, clear customer communication, and reconciliation work together.
+
 ## Next steps
 
 Build the Chapter 57 project in Test Mode; then practise webhook recovery and reconciliation. Review Razorpay’s official documentation for current fields, product availability, security guidance, and account-specific requirements before using any flow in production.
+
