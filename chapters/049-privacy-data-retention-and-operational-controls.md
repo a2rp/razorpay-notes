@@ -27,3 +27,7 @@ Answer: Identify secrets and personal fields; redact or remove them; log safe ID
 ## Key takeaway
 
 Minimize personal data, define retention, and limit access to operational records.
+
+## References
+
+- [Razorpay privacy policy](https://razorpay.com/privacy/)

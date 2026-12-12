@@ -27,3 +27,7 @@ Answer: Find the internal order and provider IDs; check server logs with a corre
 ## Key takeaway
 
 Use payment retrieval for verification and reconciliation, not as a replacement for a well-designed state model.
+
+## References
+
+- [Razorpay Payments API](https://razorpay.com/docs/api/payments/)

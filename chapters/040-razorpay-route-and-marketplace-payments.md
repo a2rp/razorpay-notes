@@ -27,3 +27,7 @@ Answer: Store booking/order ID, verified payment ID, platform fee calculation, l
 ## Key takeaway
 
 Marketplace money movement requires explicit ownership, linked records, and careful treatment of refunds and disputes.
+
+## References
+
+- [Razorpay Route](https://razorpay.com/docs/route/)

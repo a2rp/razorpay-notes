@@ -35,3 +35,7 @@ Answer: ₹700, assuming no other adjustments and the provider reports that amou
 ## Key takeaway
 
 Treat refunds as auditable money operations with authorization, balance checks, repeat safety, and status tracking.
+
+## References
+
+- [Razorpay Refunds API](https://razorpay.com/docs/api/refunds/)

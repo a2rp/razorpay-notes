@@ -29,3 +29,7 @@ Answer: Use the product’s supported reference/notification flow, reconcile inc
 ## Key takeaway
 
 A QR code changes how the payer starts a transaction; verification and reconciliation remain essential.
+
+## References
+
+- [Razorpay QR codes](https://razorpay.com/docs/payments/payment-methods/upi/)

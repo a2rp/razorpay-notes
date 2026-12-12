@@ -27,3 +27,7 @@ Answer: Developers need test configuration and logs; finance needs settlement/re
 ## Key takeaway
 
 Use least privilege and auditable individual actions for money-related workflows.
+
+## References
+
+- [Razorpay security checklist](https://security.razorpay.com/security/checklist/)

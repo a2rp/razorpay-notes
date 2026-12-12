@@ -27,3 +27,7 @@ Answer: Store internal subscription ID, provider subscription ID, customer refer
 ## Key takeaway
 
 Recurring billing requires clear customer terms, lifecycle tracking, and event-driven handling of each charge.
+
+## References
+
+- [Razorpay Subscriptions](https://razorpay.com/docs/payments/subscriptions/)

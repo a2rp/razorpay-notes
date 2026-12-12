@@ -31,3 +31,7 @@ Answer: Enforce a server-side threshold, require an additional authorized review
 ## Key takeaway
 
 Payouts are controlled disbursements. Separate them from customer collections and refunds.
+
+## References
+
+- [RazorpayX Payouts](https://razorpay.com/docs/x/payouts/)

@@ -33,3 +33,7 @@ Answer: Verify the caller and internal order; inspect linked attempts; fetch cur
 ## Key takeaway
 
 Treat failures as payment-attempt outcomes, investigate uncertainty, and communicate safely.
+
+## References
+
+- [Razorpay payment errors](https://razorpay.com/docs/payments/payment-gateway/web-integration/standard/)

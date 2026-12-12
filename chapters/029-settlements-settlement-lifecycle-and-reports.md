@@ -32,3 +32,7 @@ Answer: Match the payment ID and amount in the payment record; identify its sett
 ## Key takeaway
 
 Use authoritative settlement records and keep gross, adjustment, and net values distinct.
+
+## References
+
+- [Razorpay settlements](https://razorpay.com/docs/payments/settlements/)

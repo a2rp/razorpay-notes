@@ -27,3 +27,7 @@ Answer: Ignore the browser’s claimed total; load product prices and promotion 
 ## Key takeaway
 
 Promotions are business rules that must be validated server-side and explained transparently.
+
+## References
+
+- [Razorpay offers](https://razorpay.com/docs/payments/payment-gateway/web-integration/standard/)

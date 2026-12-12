@@ -34,3 +34,7 @@ Answer: Validate product and quantity types, enforce positive allowed quantities
 ## Key takeaway
 
 HTTPS protects the channel; server validation and authorization protect the transaction logic.
+
+## References
+
+- [OWASP REST Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html)

@@ -27,3 +27,7 @@ Answer: Locate the internal reference and provider link ID; inspect the payment 
 ## Key takeaway
 
 A hosted link simplifies the collection interface but still needs secure references, verification, and reconciliation.
+
+## References
+
+- [Razorpay Payment Links API](https://razorpay.com/docs/api/payment-links/)

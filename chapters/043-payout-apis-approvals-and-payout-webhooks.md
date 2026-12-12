@@ -29,3 +29,7 @@ Answer: Find the original internal payout intent and provider ID; inspect curren
 ## Key takeaway
 
 Treat every payout as a uniquely tracked, authorized, auditable operation.
+
+## References
+
+- [RazorpayX Payout API](https://razorpay.com/docs/api/x/payouts/)

@@ -35,3 +35,7 @@ Answer: Require an authenticated staff/service role; load the payment from serve
 ## Key takeaway
 
 Protect secrets and enforce authorization on every endpoint that can affect payment state.
+
+## References
+
+- [Razorpay security checklist](https://security.razorpay.com/security/checklist/)

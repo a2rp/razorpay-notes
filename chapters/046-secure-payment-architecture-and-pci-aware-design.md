@@ -34,3 +34,7 @@ Answer: API secret—secret manager and rotation; order amount—server-side cal
 ## Key takeaway
 
 Design to minimize sensitive data and verify every trust boundary.
+
+## References
+
+- [Razorpay security checklist](https://security.razorpay.com/security/checklist/)

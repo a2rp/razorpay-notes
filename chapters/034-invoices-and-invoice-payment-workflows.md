@@ -27,3 +27,7 @@ Answer: ₹2,500, provided the product and invoice configuration support partial
 ## Key takeaway
 
 Keep invoice, payment, and refund records distinct and verify the product’s current billing capabilities.
+
+## References
+
+- [Razorpay Invoices API](https://razorpay.com/docs/api/invoices/)

@@ -27,3 +27,7 @@ Answer: Capture a stable internal ticket/order reference where supported; subscr
 ## Key takeaway
 
 Hosted products simplify collection interfaces, but your business still needs reliable records and fulfilment.
+
+## References
+
+- [Razorpay Payment Pages](https://razorpay.com/docs/payments/payment-pages/)

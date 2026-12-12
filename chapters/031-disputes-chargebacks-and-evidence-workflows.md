@@ -35,3 +35,7 @@ Answer: Link it to the verified payment and order; preserve delivery and custome
 ## Key takeaway
 
 Use a timely, auditable, privacy-aware dispute process and follow the case-specific official instructions.
+
+## References
+
+- [Razorpay disputes](https://razorpay.com/docs/payments/disputes/)

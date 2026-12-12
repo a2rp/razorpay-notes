@@ -31,3 +31,7 @@ Answer: Pause or route the transfer according to current Route rules and your ap
 ## Key takeaway
 
 Validate linked accounts on the backend and preserve the full payment-to-transfer audit trail.
+
+## References
+
+- [Razorpay Route transfers](https://razorpay.com/docs/route/transfers/)

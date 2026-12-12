@@ -34,3 +34,7 @@ Answer: Do not fulfil. Send the reference to the backend, validate that it belon
 ## Key takeaway
 
 Mobile callbacks help navigation; server verification controls the payment outcome.
+
+## References
+
+- [Razorpay mobile integrations](https://razorpay.com/docs/payments/payment-gateway/mobile-integration/)

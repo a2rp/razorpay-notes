@@ -37,3 +37,7 @@ Answer: Stop or pause charges according to the documented state rules, update th
 ## Key takeaway
 
 Customer records identify people; mandates represent separate payment permissions. Handle both securely.
+
+## References
+
+- [Razorpay customers API](https://razorpay.com/docs/api/customers/)

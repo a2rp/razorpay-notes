@@ -35,3 +35,7 @@ Answer: Fetch the payment, verify order, amount, currency, and status, record th
 ## Key takeaway
 
 Reconciliation is a repeatable control process, not a one-time spreadsheet exercise.
+
+## References
+
+- [Razorpay settlements and reconciliation](https://razorpay.com/docs/payments/settlements/)

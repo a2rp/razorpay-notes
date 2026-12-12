@@ -35,3 +35,7 @@ Answer: Valid signed event updates one payment; invalid signature returns an err
 ## Key takeaway
 
 Test security and failure paths as deliberately as the happy path.
+
+## References
+
+- [Razorpay webhooks validation and testing](https://razorpay.com/docs/webhooks/validate-test/)

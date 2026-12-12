@@ -27,3 +27,7 @@ Answer: Pause fulfilment; check the environment, payment ID, order mapping, webh
 ## Key takeaway
 
 Plugins reduce implementation effort but require careful verification, updates, and operations.
+
+## References
+
+- [Razorpay integrations](https://razorpay.com/docs/payments/payment-gateway/ecommerce-plugins/)
