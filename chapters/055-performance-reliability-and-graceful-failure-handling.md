@@ -32,3 +32,7 @@ Answer: A truthful pending/checking state with a safe refresh path. The backend 
 ## Key takeaway
 
 Design for partial failure and preserve accurate state while dependent systems recover.
+
+## References
+
+- [Razorpay API documentation](https://razorpay.com/docs/api/)

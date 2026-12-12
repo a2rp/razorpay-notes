@@ -50,3 +50,7 @@ Razorpay integrations are reliable when server-side verification, safe event pro
 
 Build the Chapter 57 project in Test Mode; then practise webhook recovery and reconciliation. Review Razorpay’s official documentation for current fields, product availability, security guidance, and account-specific requirements before using any flow in production.
 
+
+## References
+
+- [Razorpay documentation](https://razorpay.com/docs/)

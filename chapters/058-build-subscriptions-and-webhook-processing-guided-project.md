@@ -42,3 +42,7 @@ Answer: Preserve the event for audit, fetch current provider state, apply a perm
 ## Key takeaway
 
 Recurring state and individual payment state must both be modeled, verified, and reconciled.
+
+## References
+
+- [Razorpay Subscriptions](https://razorpay.com/docs/payments/subscriptions/)

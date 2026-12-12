@@ -27,3 +27,7 @@ Answer: Measure oldest unprocessed event age and queue depth; alert above a test
 ## Key takeaway
 
 Log enough to diagnose, monitor business outcomes, and rehearse incident recovery.
+
+## References
+
+- [Razorpay webhooks](https://razorpay.com/docs/webhooks/)

@@ -37,3 +37,7 @@ Answer: Confirm the production endpoint’s configured webhook secret, raw body 
 ## Key takeaway
 
 Environment separation, safe secret injection, and rollback planning are part of payment correctness.
+
+## References
+
+- [Razorpay API keys](https://razorpay.com/docs/payments/dashboard/account-settings/api-keys/)

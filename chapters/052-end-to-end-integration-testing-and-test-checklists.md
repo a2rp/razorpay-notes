@@ -35,3 +35,7 @@ Answer: Create a test cart; verify server-calculated amount; create the provider
 ## Key takeaway
 
 Test the whole lifecycle, including retries and side effects, before production.
+
+## References
+
+- [Razorpay test mode](https://razorpay.com/docs/payments/payment-gateway/test-card-upi-details/)

@@ -36,3 +36,7 @@ Answer: Keep the internal order pending, inspect current status before another a
 ## Key takeaway
 
 Build the smallest safe flow first: server amount, provider order, server verification, single fulfilment.
+
+## References
+
+- [Razorpay Standard Checkout](https://razorpay.com/docs/payments/payment-gateway/web-integration/standard/build-integration/)

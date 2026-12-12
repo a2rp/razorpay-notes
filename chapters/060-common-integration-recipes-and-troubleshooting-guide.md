@@ -37,3 +37,7 @@ Answer: Include incident window, affected endpoint and environment, safe event I
 ## Key takeaway
 
 Diagnose by matching IDs, environment, signatures, and current provider state. Preserve uncertainty until it is resolved.
+
+## References
+
+- [Razorpay API errors](https://razorpay.com/docs/api/errors/)

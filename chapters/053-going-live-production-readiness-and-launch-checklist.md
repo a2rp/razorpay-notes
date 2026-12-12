@@ -35,3 +35,7 @@ Answer: No. Assign an owner and alert path, test it, then launch only when failu
 ## Key takeaway
 
 Production readiness includes people, monitoring, recovery, and support—not only code.
+
+## References
+
+- [Razorpay security checklist](https://security.razorpay.com/security/checklist/)

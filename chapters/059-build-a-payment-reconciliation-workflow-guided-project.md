@@ -48,3 +48,7 @@ Answer: Search by provider order and metadata reference; inspect the correct env
 ## Key takeaway
 
 Reconciliation detects and explains differences; it should preserve evidence and require controlled resolution.
+
+## References
+
+- [Razorpay settlements](https://razorpay.com/docs/payments/settlements/)

@@ -36,3 +36,7 @@ Answer: Simulate a lost client response after the backend creates the order; ver
 ## Key takeaway
 
 Test realistic failures and recovery paths with official test-mode scenarios, never live credentials.
+
+## References
+
+- [Razorpay test mode](https://razorpay.com/docs/payments/payment-gateway/test-card-upi-details/)
