@@ -40,3 +40,7 @@ Answer: Review the official changelog; update the version and lockfile; run unit
 ## Key takeaway
 
 Choose a maintained SDK, pin dependencies, and validate its behavior against current API documentation.
+
+## References
+
+- [Razorpay SDKs](https://razorpay.com/docs/payments/server-integration/)

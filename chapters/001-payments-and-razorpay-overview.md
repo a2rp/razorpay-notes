@@ -55,3 +55,7 @@ Answer: Browser selects item and opens Checkout; server validates cart, computes
 ## Key takeaway
 
 Treat payment integration as a coordinated workflow, not a button. The server owns amounts, verification, and fulfilment decisions.
+
+## References
+
+- [Razorpay Payment Gateway documentation](https://razorpay.com/docs/payments/)

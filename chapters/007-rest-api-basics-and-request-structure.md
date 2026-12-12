@@ -41,3 +41,7 @@ Answer: ₹850 equals 85,000 paise. The server should compute this total and val
 ## Key takeaway
 
 Understand method, URL, headers, body, timeout, and response. Endpoint-specific documentation is the contract.
+
+## References
+
+- [Razorpay API documentation](https://razorpay.com/docs/api/)

@@ -36,3 +36,7 @@ Answer: The backend uses the secret for API calls and verification. The browser 
 ## Key takeaway
 
 Checkout is one piece of a server-owned payment workflow. Keep secrets and final decisions on the backend.
+
+## References
+
+- [Razorpay Standard Checkout](https://razorpay.com/docs/payments/payment-gateway/web-integration/standard/)

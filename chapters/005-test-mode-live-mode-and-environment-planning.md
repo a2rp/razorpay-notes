@@ -40,3 +40,7 @@ Answer: Require passing test-mode cases, signature verification, webhook validat
 ## Key takeaway
 
 Test thoroughly with test credentials and promote configuration deliberately. Never copy secrets between environments casually.
+
+## References
+
+- [Razorpay test and live modes](https://razorpay.com/docs/payments/dashboard/account-settings/api-keys/)

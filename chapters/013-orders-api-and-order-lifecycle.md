@@ -43,3 +43,7 @@ Answer: Recalculate and validate the cart. Do not silently reuse an order with a
 ## Key takeaway
 
 Create payment orders server-side, persist the IDs, and verify the resulting payment before fulfilling.
+
+## References
+
+- [Razorpay Orders API](https://razorpay.com/docs/api/orders/)

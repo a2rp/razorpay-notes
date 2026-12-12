@@ -39,3 +39,7 @@ Answer: Validate each delivery, detect the stored event identity, acknowledge th
 ## Key takeaway
 
 Webhooks are valuable asynchronous signals, but require signature validation, deduplication, and resilient processing.
+
+## References
+
+- [Razorpay webhooks](https://razorpay.com/docs/webhooks/)

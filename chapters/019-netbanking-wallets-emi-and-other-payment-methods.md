@@ -29,3 +29,7 @@ Answer: Preserve the pending attempt; let the customer revisit an order-status p
 ## Key takeaway
 
 Different payment methods change the customer journey. They do not remove server verification.
+
+## References
+
+- [Razorpay payment methods](https://razorpay.com/docs/payments/payment-methods/)

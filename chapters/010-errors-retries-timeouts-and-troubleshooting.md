@@ -38,3 +38,7 @@ Answer: Use a short timeout, a small bounded number of retries with exponential 
 ## Key takeaway
 
 Handle uncertainty explicitly. A timeout is not the same as a failed business operation.
+
+## References
+
+- [Razorpay API errors](https://razorpay.com/docs/api/errors/)

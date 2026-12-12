@@ -32,3 +32,7 @@ Answer: A neutral “We’re checking your payment” state, with a safe status 
 ## Key takeaway
 
 Be honest with the customer while the backend resolves the authoritative payment state.
+
+## References
+
+- [Razorpay payment verification](https://razorpay.com/docs/payments/payment-gateway/web-integration/standard/)

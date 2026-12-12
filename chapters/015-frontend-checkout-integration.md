@@ -39,3 +39,7 @@ Answer: Disable repeated submissions while creating the order; show Checkout; on
 ## Key takeaway
 
 Frontend code handles interaction, not payment authority.
+
+## References
+
+- [Razorpay Standard Checkout integration](https://razorpay.com/docs/payments/payment-gateway/web-integration/standard/build-integration/)

@@ -53,3 +53,7 @@ Answer: Store an internal order ID, expected amount and currency, customer refer
 ## Key takeaway
 
 Model orders, attempts, captures, refunds, settlements, and disputes as related records with separate lifecycles.
+
+## References
+
+- [Razorpay payment lifecycle](https://razorpay.com/docs/payments/payment-gateway/)

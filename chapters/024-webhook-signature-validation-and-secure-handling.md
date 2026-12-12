@@ -35,3 +35,7 @@ Answer: Confirm the configured webhook secret; capture and compare the raw body 
 ## Key takeaway
 
 Preserve and verify the exact raw request body before parsing or changing records.
+
+## References
+
+- [Razorpay webhook signature validation](https://razorpay.com/docs/webhooks/validate-test/)

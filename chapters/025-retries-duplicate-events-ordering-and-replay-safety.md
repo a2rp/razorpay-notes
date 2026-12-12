@@ -29,3 +29,7 @@ Answer: Use a transactional outbox or durable job record so the email can be ret
 ## Key takeaway
 
 At-least-once delivery means duplicate-safe processing, durable jobs, and state-aware updates.
+
+## References
+
+- [Razorpay webhook validation and duplicate events](https://razorpay.com/docs/webhooks/validate-test/)

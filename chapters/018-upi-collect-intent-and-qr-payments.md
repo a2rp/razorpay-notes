@@ -29,3 +29,7 @@ Answer: Create the order on the server; open the provider-supported intent; keep
 ## Key takeaway
 
 UPI intent or QR changes the interaction, not the need for trusted server-side payment status.
+
+## References
+
+- [Razorpay UPI payments](https://razorpay.com/docs/payments/payment-methods/upi/)

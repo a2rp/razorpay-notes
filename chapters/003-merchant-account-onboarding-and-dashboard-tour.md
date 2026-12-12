@@ -47,3 +47,7 @@ Answer: Confirm the business account and product access; identify test mode; ass
 ## Key takeaway
 
 Good onboarding includes both technical access and operational responsibility. Account availability and requirements can vary, so verify them in official Razorpay resources.
+
+## References
+
+- [Razorpay Dashboard](https://razorpay.com/docs/)

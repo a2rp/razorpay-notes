@@ -34,3 +34,7 @@ Answer: Confirm staging variables are present and current; confirm key ID and se
 ## Key takeaway
 
 Authenticate server-side, protect credentials, and troubleshoot mode and access separately from request validation.
+
+## References
+
+- [Razorpay API authentication](https://razorpay.com/docs/api/authentication/)

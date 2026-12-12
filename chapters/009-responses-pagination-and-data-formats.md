@@ -46,3 +46,7 @@ Answer: Query a bounded time window, follow documented pagination, upsert record
 ## Key takeaway
 
 Parse defensively, respect the documented schema, and design list processing for pagination and recovery.
+
+## References
+
+- [Razorpay API documentation](https://razorpay.com/docs/api/)

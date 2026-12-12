@@ -33,3 +33,7 @@ Answer: Remove raw PAN, CVV, and secret authentication data. Retain only permitt
 ## Key takeaway
 
 Use the supported Checkout/tokenization flow. Keep raw card credentials out of your systems.
+
+## References
+
+- [Razorpay card payments](https://razorpay.com/docs/payments/payment-methods/cards/)

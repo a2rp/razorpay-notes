@@ -50,3 +50,7 @@ Answer: A Payment Link or an invoice may fit better than building Checkout into 
 ## Key takeaway
 
 Choose the narrowest product that fits the business workflow, then verify current eligibility and API behavior in official documentation.
+
+## References
+
+- [Razorpay product documentation](https://razorpay.com/docs/)

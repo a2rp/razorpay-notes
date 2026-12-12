@@ -35,3 +35,7 @@ Answer: An attacker could substitute a different order ID and ask the server to 
 ## Key takeaway
 
 Use the documented Checkout signature formula, trusted server-side values, and a status check before fulfilment.
+
+## References
+
+- [Razorpay signature verification](https://razorpay.com/docs/payments/payment-gateway/web-integration/standard/integration-steps/)

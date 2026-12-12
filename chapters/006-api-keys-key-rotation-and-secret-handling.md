@@ -35,3 +35,7 @@ Answer: No secret is hard-coded; the client receives only values explicitly inte
 ## Key takeaway
 
 Protect the secret as a password for API access. If it leaks, rotate it; do not rely on deleting the text.
+
+## References
+
+- [Razorpay API keys](https://razorpay.com/docs/payments/dashboard/account-settings/api-keys/)

@@ -41,3 +41,7 @@ Answer: Follow the integration’s documented capture configuration and verify t
 ## Key takeaway
 
 Verify against server-owned values, check the relevant payment state, and make fulfilment repeat-safe.
+
+## References
+
+- [Razorpay Orders API](https://razorpay.com/docs/api/orders/)

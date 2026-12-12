@@ -37,3 +37,7 @@ Answer: Persist the payout intent and documented idempotency key before sending 
 ## Key takeaway
 
 Use operation-specific idempotency and independently make your own fulfilment safe to repeat.
+
+## References
+
+- [Razorpay idempotency guidance](https://razorpay.com/docs/api/)
